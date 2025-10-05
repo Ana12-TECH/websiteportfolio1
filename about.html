@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - About</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            height: 100%;
+            background-color: rgb(191, 147,42); 
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo img {
+            height: 100px;
+            margin-right: 10px;
+        }
+        .logo h2 {
+            font-size: 30px;
+            font-weight: bold;
+            color: rgb(158, 98, 0);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+        nav ul li {
+            margin: 0 15px;
+            font-size: 25px;
+        }
+        nav ul a {
+            text-decoration: none;
+            color: rgb(158, 98, 0);
+            font-weight: bold;
+            padding: 8px 16px;
+        }
+        #about {
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .about-col-1 {
+            flex-basis: 35%;
+            align-items: center;
+            max-width: 100%;
+        }
+        .about-col-2 {
+            flex-basis: 60%;
+            text-align: left;
+        }
+        .sub-title {
+            font-size: 60px;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 25px;
+            line-height: 1.6;
+            color: rgb(236, 220,168);
+        }
+        .adjusted-image {
+            width: 400px;
+            height: 400px;
+        }
+    </style>
+</head>
+<body>
+    <nav> 
+        <div class="logo">
+            <img src="c:/Users/anaje/OneDrive/Documents/Downloads/Floral_Emblem_with_Ana_Jean_Portrait-removebg-preview.png" alt="Logo">           
+            <h2><b>Ana Jean Sumido</b></h2>
+        </div>
+        <ul> 
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="c:/Users/anaje/OneDrive/Documents/Downloads/303ba37a-5a5b-45b2-b347-6fd6918b245f-removebg-preview.png" alt="profile" class="adjusted-image">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Hi! I'm Ana Jean Sumido, and even though coding isn't my strongest skill yet, I'm determined to learn, just like I'm working hard to improve my English. I'm a second-year student excited to explore web development and hope to contribute to interesting projects someday, while continuously growing both my technical and language abilities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

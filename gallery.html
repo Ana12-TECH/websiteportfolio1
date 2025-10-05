@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            height: 100%;
+            background-color: rgb(191,147,42);
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            font-size: 20px;
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+        .logo-container img {
+            height: 100px; 
+            margin-right: 10px;
+        }
+        .logo-container h2 {
+            color: rgb(158,98,0);
+            font-size: 30px;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+        nav ul li {
+            margin: 0 10px;
+            font-size: 25px;
+        }
+        nav ul a {
+            text-decoration: none;
+            color: rgb(158,98,0);
+            font-weight: bold;
+            padding: 10px 20px;
+            transition: color 0.3s ease;
+        }
+        nav ul a:hover {
+            color: rgb(252,252,247);
+        }
+        h1 {
+            font-size: 40px;
+            color: rgb(252,252,247);
+            text-align: center;
+            margin: 20px 0;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); 
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: rgb(158,98,0);
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .card img {
+            width: 100%;
+            height: 250px; 
+            object-fit: cover; 
+            border-radius: 10px;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .card p {
+            color: rgb(236,220,168);
+            margin-top: 10px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <nav>            
+        <div class="logo-container">
+            <img src="c:/Users/anaje/OneDrive/Documents/Downloads/Floral_Emblem_with_Ana_Jean_Portrait-removebg-preview.png" alt="Logo">
+            <h2>Ana Jean Sumido</h2>
+        </div>
+        <ul> 
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="gallery.html">GALLERY</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <section id="my-gallery">
+        <h1>My Gallery</h1>
+        <div class="grid-container">
+            <div class="card">
+                <img src="c:/Users/anaje/OneDrive/Documents/Downloads/303ba37a-5a5b-45b2-b347-6fd6918b245f-removebg-preview.png" alt="Me">
+                <p>Me</p>
+            </div>
+            <div class="card">
+                <img src="c:/Users/anaje/OneDrive/Documents/Downloads/c52279a2-09ed-41fc-80d1-484b451196fc-removebg-preview.png" alt="My Boyfriend">
+                <p>My Boyfriend</p>
+            </div>
+            <div class="card">
+                <img src="c:/Users/anaje/OneDrive/Documents/Downloads/37218330-0e91-460e-bf7e-0cbd5e9b7997.jpg" alt="Eating cravings while watching movie">
+                <p>Eating cravings while watching movie</p>
+            </div>
+            <div class="card">
+                <img src="c:/Users/anaje/OneDrive/Documents/Downloads/download-removebg-preview.png" alt="Favorite water">
+                <p>Favorite water</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
